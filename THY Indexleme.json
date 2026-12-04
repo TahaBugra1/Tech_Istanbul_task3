@@ -1,0 +1,156 @@
+{
+  "name": "THY Indexleme",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "bf6787ef-6bf8-48d5-88d9-35bbdbc658cb",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "jsCode": "return [\n  {\n    json: {\n      text: `KAYNAK: TK Cüzdan ile Avantajlı Ödeme | Türk Hava Yolları\nURL: https://www.turkishairlines.com/tr-eg/tk-cuzdan/\nŞirket: Türk Hava Yolları (THY)\n\nTK Cüzdan ile avantajlı seyahati keşfedin!\n\nTürk Hava Yolları'nın, Miles&Smiles üyelerine özel ürünü TK Cüzdan ile ödeme ve iade süreçlerini kolayca tamamlayabilirsiniz. Üstelik, dört farklı kur seçeneğinden biriyle oluşturacağınız dijital cüzdanınıza yapılacak iadelerde artırımlı TK Para kazanabilirsiniz.\n\nHIZLI ÖDEME YÖNTEMİ\nMiles&Smiles üyeliğinize bağlı olan TK Cüzdan hesabınızı dört farklı para biriminden (TRY, EUR, USD, GBP) herhangi biriyle oluşturabilir, uçak bileti ve ek hizmet ödemelerinizi hızlı bir şekilde tamamlayabilirsiniz.\n\nKOLAY İADE RAHATLIĞI\nUçuş aksaklıklarında tarafınıza tanımlanan bakiyenizi TK Cüzdan'a yükleyerek iade sürecinizi kolaylaştırabilir, dijital cüzdanınıza tanımlamış olduğunuz kredi veya banka kartınıza dilediğiniz zaman geri aktarabilirsiniz.\n\nARTIRIMLI İADE AVANTAJI\nİnternet sitemiz veya mobil uygulamamız üzerinden satın aldığınız uçak biletlerinin iade bedellerini doğrudan TK Cüzdan'a yaparak, iade bedelinin üstünde TK Para kazanma ayrıcalığından faydalanabilirsiniz.\n\nTK CÜZDAN AVANTAJLARINDAN YARARLANMANIZ İÇİN GEREKENLER\n\nMiles&Smiles üyeliği:\nYeni dijital ödeme yöntemimiz TK Cüzdan'ı açmak ve kullanmak için Miles&Smiles üyesi olmak gerekiyor. Zaten üye iseniz hesabınıza giriş yaparak, değilseniz sayfamızdan Miles&Smiles üyelik başvurusunda bulunarak süreci ilerletebilirsiniz.\n\nDijital cüzdan oluşturma:\nÜye olduktan veya üye girişi yaptıktan sonra, profilinizden TK Cüzdan kısmına girip seçeceğiniz para birimiyle dijital cüzdanınızı oluşturabilirsiniz. Oluşturduğunuz hesaba bakiye yükleyebilir, kredi veya banka kartınızı kaydedip ödeme yapabilirsiniz.\n\nTK CÜZDAN SIKÇA SORULAN SORULAR\n\nS: TK Cüzdan nedir? Detaylı bilgi\nC: TK Cüzdan, Türk Hava Yolları'nın Miles&Smiles üyelerine özel olarak geliştirdiği bir dijital seyahat cüzdanıdır. TK Cüzdan ile ödemelerinizi hızlı şekilde gerçekleştirebilir, kolay iade rahatlığından faydalanabilir ve artırımlı iade seçeneğiyle TK Para kazanabilirsiniz.\n\nS: TK Cüzdan hesabımı nasıl oluşturabilirim? Detaylı bilgi\nC: Miles&Smiles üyesiyseniz internet sitemiz veya mobil uygulamamız üzerinden Miles&Smiles hesabınıza giriş yaparak dijital cüzdanınızı oluşturabilirsiniz.\n\nS: TK Cüzdan'a nasıl bakiye yükleyebilirim? Detaylı bilgi\nC: TK Cüzdan'a bakiye yüklemenin iki ayrı yolu bulunuyor. Rezervasyonunuzu oluştururken ödeme sayfasına geldiğinizde, ödeme yöntemi olarak TK Cüzdan'ı seçebilir; ödenecek tutarın bu esnada kredi kartı veya banka kartınızdan çekilerek TK Cüzdan'a aktarılmasını ve ardından dijital cüzdandan çekilmesini sağlayabilirsiniz. Bir diğer yöntem ise Miles&Smiles hesabınıza giriş yaparak TK Cüzdan'a direkt olarak bakiye yüklemektir.\n\nS: TK Cüzdan hesabımda hangi para birimleriyle işlem yapabilirim? Detaylı bilgi\nC: TK Cüzdan'ı Türk lirası (TRY), Euro (EUR), Amerikan doları (USD), İngiliz sterlini (GBP) olmak üzere dört ayrı para birimi ile oluşturabilirsiniz. Dijital cüzdan için yalnız bir para birimi seçebileceğinizi ve seçilen biriminin daha sonra değiştirilemeyeceğini lütfen unutmayın.\n\nS: TK Cüzdan hesabımda kullandığım para birimini nasıl değiştirebilirim? Detaylı bilgi\nC: TK Cüzdan hesabınızı kapatıp yeniden açabilir ve para biriminizi ancak bu yolla değiştirebilirsiniz. TK Cüzdan ile ödemesi yapılmış bekleyen uçuşunuz yok ise, TK Cüzdan bakiyeniz sıfır olduğunda hesabınızı kapatabilirsiniz. TK Cüzdan hesabınızdaki mevcut bakiyeyi kredi veya banka kartınıza geri yükledikten sonra TK Cüzdan kapatma işlemini tamamlayabilirsiniz. Bu durumda, kullanılmamış TK Para miktarınız iptal edilir.\n\nS: TK Para nedir? Detaylı bilgi\nC: Miles&Smiles üyesi yolcularımız, iade bedeli TK Cüzdan'a aktarılan uçuşlardan TK Para kazanabilir. TK Para miktarınız, iade işlemi tamamlandıktan hemen sonra dijital cüzdanınıza yüklenir. Artırımlı iade ile alınan TK Para sonraki biletleme ve ek hizmet alımlarınız için kullanılabilir.\n\nS: TK Cüzdan'daki parayı kredi kartıma geri yüklemek için ne yapmalıyım? Detaylı bilgi\nC: TK Cüzdan'a yapılmış bakiye yüklemeleri ve TK Cüzdan'a alınan artırım özelliksiz iadeler kredi/banka kartına iade alınabilir. Bu durumda dijital cüzdanınızdaki TK Para haricindeki tutarın tamamı iade edilecek olup parçalı iade söz konusu değildir.\n\nS: Miles&Smiles üyesiyim ama TK Cüzdan oluşturamıyorum, ne yapmalıyım? Detaylı bilgi\nC: TC kimlik numaranız, telefon numaranız ya da e-posta adresiniz farklı bir Miles&Smiles üyeliği için kullanılmış ise cüzdan oluşturamazsınız. Geri bildirim formunu doldurarak talepte bulunabilirsiniz.\n\nS: TK Cüzdan hangi işlemlerle kullanılamaz? Detaylı bilgi\nC: Aşağıdaki işlemlerde TK Cüzdan kullanılamaz:\n- Bilet değişiklik işlemleri\n- Fiyatı sabitle hizmetinin satın alımı\n- Hediye kartı satın alımı\n- Miles&Smiles Mil işlemleri ve ödül bilet düzenleme\n- Star Alliance ödül bilet düzenleme\n- TRY, EUR, USD, GBP dışındaki para birimleriyle yapılan biletleme işlemleri\n- Interline uçuşların satın alımı (başka havayollarının uçuşları)\n\nNot: TK Cüzdan ürünü hakkında kullanım detayları ve şartları için \"TK Cüzdan kurallar ve koşullar\" sayfasına bakılabilir.\n`,\n      source: \"https://www.turkishairlines.com/tr-eg/tk-cuzdan/\"\n    }\n  },\n  {\n    json: {\n      text: `KAYNAK: TKPAY Cüzdan: Hızlı, Güvenli ve Avantajlı Dijital Cüzdan | Türk Hava Yolları\nURL: https://www.turkishairlines.com/tr-us/tkpay-cuzdan/\nŞirket: Türk Hava Yolları (THY)\n\nHIZLI, GÜVENLİ, AVANTAJLARLA DOLU DİJİTAL CÜZDAN: TKPAY CÜZDAN\n\nTürk Hava Yolları'nın yeni dijital ödeme sistemi TKPAY Cüzdan, seyahatiniz boyunca tüm ödemelerinizde yanınızda! TKPAY Cüzdan ön ödemeli kart ile dilediğiniz yerde harcama yapabilir, Millerinizi paraya dönüştürebilir, 7/24 ücretsiz para transferi yapabilirsiniz. Dahası, uçak bileti alımlarında TK Para ve birçok anlaşmalı kurumda nakit iade kazanabilirsiniz.\n\nHIZLI VE KOLAY İŞLEMLER\nTKPAY Cüzdan hesabınıza EFT/havale ile, banka/kredi kartlarıyla veya ATM'den para yükleyebilir, TKPAY Cüzdan ön ödemeli kartla QR ile harcama yapabilir; cüzdan hesabınızdan banka hesaplarınıza 7/24 ücretsiz para transferi gerçekleştirebilirsiniz.\n\nPARA YÜKLEMEDE KOLAYLIK\nTKPAY Cüzdan'a; EFT/havale ile, banka/kredi kartlarıyla veya ATM'den para yükleyebilirsiniz. Ayrıca, Türk Hava Yolları iade/tazminat ödemelerinizi kolayca alabilirsiniz.\n\nMİLLERİ TL'YE ÇEVİRME AVANTAJI\nTKPAY Cüzdan ile Millerinizi anında Türk lirasına çevirebilir, çevirdiğiniz tutarı TKPAY Cüzdan ön ödemeli kart ile dilediğiniz yerde harcayabilirsiniz.\n\nTK PARA VE NAKİT İADE KAZANMA FIRSATI\nTKPAY Cüzdan ile uçak bileti ödemelerinizde TK Para kazanabilir, bunlarla bilet ve ek hizmet ödemesi yapabilir, birçok anlaşmalı noktada TKPAY Cüzdan ön ödemeli kart ile yapacağınız harcamalarda nakit iade alabilirsiniz.\n\nTK Cüzdan'dan TKPAY Cüzdan'a geçebilirsiniz:\nEğer TK Cüzdan sahibiyseniz, Türk Hava Yolları mobil uygulamasındaki \"TKPAY Cüzdan\" menüsüne tıklayarak sözleşmeleri kabul edebilir, TKPAY Cüzdan'ın hızlı, kolay ve avantajlarla dolu dünyasına adım atabilirsiniz.\n\nYeni bir TKPAY Cüzdan hesabı oluşturabilirsiniz:\nYeni bir cüzdan hesabı oluşturmak için Türk Hava Yolları mobil uygulamasında yer alan \"TKPAY Cüzdan\" menüsüne tıklayıp sözleşmeleri kabul ederek TKPAY Cüzdan ayrıcalıklardan faydalanmaya başlayabilirsiniz.\n\nTÜM ALIŞVERİŞLERİNİZ İÇİN TKPAY KART\nTamamen ücretsiz şekilde kullanabileceğiniz fiziksel TKPAY Kart ile alışverişlerinizi güvenle gerçekleştirebilir, nakit iade kampanyaları ve özel avantajlardan yararlanırken tüm harcamalarınızı yönetebilirsiniz.\n- Harcadıkça TK Para kazanın: TKPAY Kart ile yapacağınız tüm harcamalarda yurt içinde %3, yurt dışında %5 TK Para kazanabilirsiniz.\n- Kart ücreti ödemeyin: TKPAY Kart'ı, herhangi bir kullanım veya aidat ücreti ödemeden tüm alışverişlerinizde kullanabilirsiniz.\n- ATM'leri ücretsiz kullanın: Türkiye'deki tüm ATM'lerde, TKPAY Kart ile ücretsiz para çekebilir ve yatırabilirsiniz.\n\nTÜRKİYE SEYAHATİNİZDE TKPAY CÜZDAN'IN AVANTAJLARINDAN YARARLANIN\nTürkiye ziyaretiniz boyunca TKPAY Cüzdan ile QR kod kullanarak kolayca ödeme yapabilir, Millerinizi Türk lirasına dönüştürebilir ve avantajlı kurla komisyonsuz döviz dönüşümü gerçekleştirebilirsiniz. Üstelik ücretsiz nakit çekme, bakiye yükleme ve 300 Euro'ya varan nakit iade fırsatlarından yararlanabilirsiniz.\n\nTKPAY CÜZDAN İLE ÜYELERE ÖZEL AVANTAJLAR\nTKPAY Cüzdan'ın avantajlar dünyasında ulaşımdan yeme-içmeye, giyimden konaklamaya birçok sektörde üyelere özel fırsatlardan yararlanabilirsiniz.\n\nTKPAY CÜZDAN HAKKINDA SIKÇA SORULAN SORULAR\n\nGENEL BİLGİ\n\nS: TKPAY nedir?\nC: Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri A.Ş., 6493 sayılı Kanun çerçevesinde Türkiye Cumhuriyet Merkez Bankası tarafından yetkilendirilmiş bir elektronik para ve ödeme hizmetleri kuruluşudur.\n\nS: TKPAY Cüzdan nedir?\nC: Türk Hava Yolları'nın Miles&Smiles üyelerine sunduğu dijital bir cüzdandır.\n\nS: TKPAY Cüzdan'ı kimler kullanabilir?\nC: Miles&Smiles üyesi olan herkes TKPAY Cüzdan'ı kullanabilir.\n\nS: TKPAY Cüzdan nerelerde kullanılabilir?\nC: Kimlik doğrulaması yapılmayan cüzdan hesapları Türk Hava Yolları internet sitesi ve mobil uygulaması üzerinden bilet ve ek hizmet ödemelerinde kullanılabilir. Kimlik doğrulama yaptıktan sonra otomatik olarak oluşan TKPAY Dijital Kart sayesinde ise hem online alışverişte hem de fiziki POS işlemlerinde QR kod ile kullanım yapılabilir.\n\nS: TK Para nedir?\nC: TK Para, yalnızca Türk Hava Yolları uçuşlarında geçerli olan hediye paradır. Nakit olarak çekilemez veya karta iade alınamaz.\n\nS: TKPAY Dijital Kart yurt dışında kullanılabilir mi?\nC: TKPAY Dijital Kart, yurt dışı online alışverişlerde kullanılabilir. QR kod ile ödeme yalnızca Türkiye'de geçerlidir.\n\nS: TKPAY Dijital Kart nasıl oluşturulur?\nC: Hesap doğrulama işlemi tamamlandıktan sonra TKPAY Dijital Kart otomatik olarak oluşturulur. En fazla üç adet yeni kart oluşturulabilir.\n\nS: TKPAY Cüzdan'a geçiş yapıldığında mevcut cüzdan hesabında bulunan bakiyeler kullanılabilir mi?\nC: TKPAY Cüzdan'a geçiş yaptıktan sonra bakiyeler Türk Hava Yolları uçuşlarında bilet ve ek hizmet ödemeleri için kullanılabilir ancak yüklenen bakiyeleri karta geri çekilemez. Dilerseniz TKPAY Cüzdan'a geçiş yapmadan önce bakiyelerinizi kartınıza iade alıp sonrasında geçiş yapabilirsiniz.\n\nS: Kazanılan nakit iadeleri nereden görüntülenir?\nC: Mobil uygulama içerisindeki \"Hesap hareketleri > Tüm işlemler/Bekleyen işlemler\" menüsünden kazanılan ve bekleyen tüm nakit iadeler görüntülenebilir.\n\nS: Bildirim ayarları nasıl değiştirilir?\nC: \"Profil > Yardım ve İletişim > TKPAY bildirim tercihleri\" bölümünden bildirim ayarları güncellenebilir.\n\nPARA YATIRMA VE ÇEKME\n\nS: Gönderilebilir ve çekilebilir bakiye nedir?\nC: Yasal mevzuat gereği kredi kartıyla yüklenen bakiyeler nakit olarak çekilemez, sadece yükleme yapılan karta iade alınabilir. Banka transferi ile yapılan işlemler nakit olarak çekilebilir veya havale/EFT yapılabilir.\n\nS: TKPAY Cüzdan'a nasıl para yüklenir?\nC: Doğrulanmış hesap sahipleri Havale/EFT, QR kod ile ATM'den yükleme ve kartla para yükleme seçenekleri ile işlem gerçekleştirebilir. Doğrulanmamış hesaplarda yalnızca kredi/banka kartıyla yükleme yapılabilir.\n\nS: TKPAY Cüzdan'a Havale/EFT ile nasıl para yüklenir?\nC: TKPAY IBAN adresine para transferi yaparken, açıklama kısmına mutlaka cüzdan sahibinin cep telefonu numarası ön yüzde gösterildiği şekilde yazılmalıdır. Aksi takdirde para transfer işlemi başarısız olur.\n\nS: Ödeme ve para transferi işlemlerinde hangi şifre kullanılmalıdır?\nC: TKPAY Cüzdan ile yapılacak ödeme ve para transferi işlemlerinde, kimlik doğrulama aşamasında oluşturulan şifre kullanılmalıdır.\n\nHESAP GÜVENLİĞİ\n\nS: Doğrulanmış hesap nedir? Doğrulanmış hesabı kimler kullanabilir?\nC: 18 yaşını doldurmuş Miles&Smiles üyesi herkes doğrulanmış hesaba geçiş yapabilir. Kimlik doğrulama ve canlılık kontrolü başarıyla tamamlandıktan sonra para transferi ve QR ile ödeme gibi özellikler kullanılabilir.\n\nS: TKPAY Cüzdan'daki kişisel bilgiler nasıl güncellenir?\nC: Kişisel bilgiler, Miles&Smiles hesabındaki \"Profilim > Kişisel Bilgilerim\" alanından güncellendiğinde otomatik olarak TKPAY Cüzdan'a yansır.\n\nS: TKPAY Cüzdan nasıl kapatılır?\nC: Cüzdan kapatma talebi, Türk Hava Yolları geri bildirim formu aracılığıyla iletilebilir.\n\nS: TKPAY Cüzdan hesap açılışında hata alındığında ne yapılmalıdır?\nC: TKPAY Cüzdan açılışı için kullanılan Miles&Smiles hesabındaki bilgilerle daha önce açılmış bir Miles&Smiles hesabı olmamalıdır. Üyelik bilgileri kontrol edilerek işlem tekrar denenebilir. Sorunun devam etmesi durumunda, hatanın ekran görüntüsünü ekleyerek geri bildirim formu üzerinden ulaşılabilir.\n\nS: Kart harcama itirazı nasıl yapılır?\nC: \"Profil > Yardım ve İletişim > Harcama itirazı\" alanından karta ait harcama itirazı oluşturulabilir.\n\nS: TKPAY Dijital Kart'ı internet alışverişine açma-kapama işlemi nasıl yapılır?\nC: Mobil uygulama içerisindeki \"TKPAY Dijital Kartım > Kart ayarları\" bölümünden ilgili kart internet alışverişlerine açılabilir veya kapatılabilir.\n\nS: TKPAY şifresi nasıl değiştirilir?\nC: Mobil uygulama içerisindeki \"Profil > Güvenlik ayarları > Şifre değişikliği\" bölümünden şifre değiştirilebilir.\n\nS: TKPAY Dijital Kart nasıl kapatılır?\nC: TKPAY Dijital Kart, mobil uygulama içerisinde yer alan \"TKPAY Dijital Kartım > Kart ayarları\" bölümünden geçici olarak kapatılabilir. Kartı kalıcı olarak kapatmak için geri bildirim formu üzerinden iletişime geçilebilir.\n\nKART İŞLEMLERİ\n\nS: TKPAY Dijital Kart nedir?\nC: Türk Hava Yolları'nın Miles&Smiles üyelerine sunduğu dijital bir cüzdandır.\n\nS: TKPAY Dijital Kart ücretli mi?\nC: Hayır, TKPAY Dijital Kart oluşturmak ücretsizdir.\n\nS: TKPAY Dijital Kart ile taksitli alışveriş yapılabilir mi?\nC: Hayır, TKPAY Dijital Kart ile taksitli alışveriş yapılamamaktadır.\n\nS: QR ile ödeme işlemi yurt dışında kullanılabilir mi?\nC: Hayır. QR kod ile ödeme yalnızca Türkiye'de kullanılabilir.\n\nNot: TKPAY Cüzdan ürünü hakkında kullanım detayları ve şartları için \"TKPAY Cüzdan kurallar ve koşullar\" sayfasına bakılabilir.\n`,\n      source: \"https://www.turkishairlines.com/tr-us/tkpay-cuzdan/\"\n    }\n  }\n];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "6de9e929-dbb9-4edb-b997-1da497eb4a76",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "mode": "insert",
+        "tableName": {
+          "__rl": true,
+          "value": "documents",
+          "mode": "list",
+          "cachedResultName": "documents"
+        },
+        "options": {
+          "queryName": "match_documents"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreSupabase",
+      "typeVersion": 1.4,
+      "position": [
+        448,
+        0
+      ],
+      "id": "2c739ed3-0455-47da-bd45-16c0fc5354f3",
+      "name": "Supabase Vector Store",
+      "credentials": {
+        "supabaseApi": {
+          "id": "ILqt3mpDfAyyPKSR",
+          "name": "Supabase account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.embeddingsGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        464,
+        160
+      ],
+      "id": "86cf67da-d8aa-4b33-875f-1270a73faeac",
+      "name": "Embeddings Google Gemini",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "JTA29u5XF7JuaWHx",
+          "name": "Google Gemini(PaLM) Api account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "metadata": {
+            "metadataValues": [
+              {
+                "name": "source",
+                "value": "={{ $json.source }}"
+              }
+            ]
+          }
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
+      "typeVersion": 1.1,
+      "position": [
+        608,
+        176
+      ],
+      "id": "00b3313b-2783-49fc-8ed9-618cbad799a8",
+      "name": "Default Data Loader"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Supabase Vector Store",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings Google Gemini": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Supabase Vector Store",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Default Data Loader": {
+      "ai_document": [
+        [
+          {
+            "node": "Supabase Vector Store",
+            "type": "ai_document",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "400fb622-658c-49b2-b9b0-b9fa788d5a63",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "3c92413613208ba7a2ee65224318c0a9d33f756ec7c72a8af17f09958dc9bdd8"
+  },
+  "nodeGroups": [],
+  "id": "HQbOpHs9rwBxzxWE",
+  "tags": []
+}
